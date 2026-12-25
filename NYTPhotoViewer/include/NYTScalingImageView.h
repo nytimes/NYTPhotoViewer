@@ -38,7 +38,7 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  *  Initializes a scaling image view with `NSData` representing an animated image. This object is a `UIScrollView` that contains a `UIImageView`. This allows for zooming and panning around the image.
  *
- *  @param imageData An `NSData` representing of an animated image for zooming and panning.
+ *  @param imageData An `NSData` representing an animated image for zooming and panning.
  *  @param frame The frame of the view.
  *
  *  @return A fully initialized object.
