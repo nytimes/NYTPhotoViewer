@@ -127,7 +127,7 @@
     self.imageView.image = imageToUse;
     
 #ifdef ANIMATED_GIF_SUPPORT
-    // It's necessarry to first assign the UIImage so calulations for layout go right (see above)
+    // It's necessary to first assign the UIImage so calculations for layout go right (see above)
     self.imageView.animatedImage = [[PINCachedAnimatedImage alloc] initWithAnimatedImageData:imageData];
 #endif
     
