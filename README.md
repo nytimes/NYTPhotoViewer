@@ -8,12 +8,17 @@ NYTPhotoViewer is a slideshow and image viewer that includes double-tap to zoom,
 
 ## Usage
 
-Usage is simple, with the option for more complicated customization when needed through a delegate relationship. In the most basic implementation, just initialize the view controller with an array of photo objects and present it as normal:
+Usage is simple, with the option for more complicated customization when needed through a delegate relationship. In the most basic implementation, just create a data source from an array of photo objects, initialize the view controller with it, and present it as normal:
 
 ```objc
-NYTPhotosViewController *photosViewController = [[NYTPhotosViewController alloc] initWithPhotos:photos];
+// `self.dataSource` is a strong property on the presenting object.
+self.dataSource = [NYTPhotoViewerArrayDataSource dataSourceWithPhotos:photos];
+
+NYTPhotosViewController *photosViewController = [[NYTPhotosViewController alloc] initWithDataSource:self.dataSource];
 [self presentViewController:photosViewController animated:YES completion:nil];
 ```
+
+`NYTPhotosViewController` does not retain its data source, so keep a strong reference to it for as long as the viewer is on screen.
 
 ## Running the Example
 

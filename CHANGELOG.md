@@ -1,3 +1,7 @@
+## develop
+
+- Updated the README usage example to use `NYTPhotoViewerArrayDataSource` ([#269](https://github.com/nytimes/NYTPhotoViewer/issues/269))
+
 ## [5.0.8](https://github.com/nytimes/NYTPhotoViewer/releases/tag/5.0.8)
 
 Changes for users of the library currently on `5.0.8`:
